@@ -534,19 +534,50 @@
 		text-decoration: none;
 	}
 	.nt-blog-card--kaggle {
-		background: linear-gradient(135deg, #6366f1 0%, #4338ca 55%, #312e81 100%);
-		color: #fff;
-		border-left-color: #1e1b4b;
+		background-color: #eef0ff;
+		background-image:
+			linear-gradient(90deg, rgba(238, 240, 255, 0.94) 0%, rgba(238, 240, 255, 0.84) 52%, rgba(224, 226, 250, 0.52) 100%),
+			url("images/kaggle-sample.jpg");
+		background-size: cover;
+		background-position: center;
+		color: #1a1a1a;
+		border-left-color: #4338ca;
 	}
 	.nt-blog-card--substack {
-		background: linear-gradient(135deg, #ff6719 0%, #c2410c 100%);
-		color: #fff;
-		border-left-color: #7c2d12;
+		background-color: #fff7f2;
+		background-image:
+			linear-gradient(90deg, rgba(255, 247, 242, 0.94) 0%, rgba(255, 247, 242, 0.84) 52%, rgba(255, 236, 224, 0.52) 100%),
+			url("images/writting-sample.jpg");
+		background-size: cover;
+		background-position: center top;
+		color: #1a1a1a;
+		border-left-color: #c2410c;
 	}
 	.nt-blog-card--itch {
-		background: linear-gradient(135deg, #fa5c5c 0%, #c0392b 100%);
+		background-color: #0a0a0a;
+		background-image:
+			linear-gradient(90deg, rgba(10, 10, 10, 0.88) 0%, rgba(10, 10, 10, 0.70) 52%, rgba(10, 10, 10, 0.38) 100%),
+			url("images/nicapotato%20itch%20screenshot.jpg");
+		background-size: cover;
+		background-position: center top;
 		color: #fff;
 		border-left-color: #7f1d1d;
+	}
+	.nt-blog-card--kaggle .nt-blog-card__platform,
+	.nt-blog-card--kaggle .nt-blog-card__title,
+	.nt-blog-card--kaggle .nt-blog-card__cta,
+	.nt-blog-card--substack .nt-blog-card__platform,
+	.nt-blog-card--substack .nt-blog-card__title,
+	.nt-blog-card--substack .nt-blog-card__cta {
+		color: #1a1a1a;
+	}
+	.nt-blog-card--kaggle .nt-blog-card__sub,
+	.nt-blog-card--substack .nt-blog-card__sub {
+		color: rgba(26, 26, 26, 0.75);
+	}
+	.nt-blog-card--kaggle .nt-blog-card__cta,
+	.nt-blog-card--substack .nt-blog-card__cta {
+		border-bottom-color: rgba(26, 26, 26, 0.35);
 	}
 	.nt-blog-card--stuff {
 		background-color: #1a252f;
@@ -594,12 +625,21 @@
 	.nt-blog-card--stuff .nt-blog-card__cta,
 	.nt-blog-card--rocknroller .nt-blog-card__platform,
 	.nt-blog-card--rocknroller .nt-blog-card__sub,
-	.nt-blog-card--rocknroller .nt-blog-card__cta {
+	.nt-blog-card--rocknroller .nt-blog-card__cta,
+	.nt-blog-card--itch .nt-blog-card__platform,
+	.nt-blog-card--itch .nt-blog-card__sub,
+	.nt-blog-card--itch .nt-blog-card__cta {
 		text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8);
 	}
 	.nt-blog-card--mindtricks .nt-blog-card__platform,
 	.nt-blog-card--mindtricks .nt-blog-card__sub,
-	.nt-blog-card--mindtricks .nt-blog-card__cta {
+	.nt-blog-card--mindtricks .nt-blog-card__cta,
+	.nt-blog-card--kaggle .nt-blog-card__platform,
+	.nt-blog-card--kaggle .nt-blog-card__sub,
+	.nt-blog-card--kaggle .nt-blog-card__cta,
+	.nt-blog-card--substack .nt-blog-card__platform,
+	.nt-blog-card--substack .nt-blog-card__sub,
+	.nt-blog-card--substack .nt-blog-card__cta {
 		text-shadow: 0 1px 0 rgba(255, 255, 255, 0.85);
 	}
 	.nt-blog-card--stuff .nt-blog-card__logo,
