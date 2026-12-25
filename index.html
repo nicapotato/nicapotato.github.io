@@ -575,6 +575,12 @@
 	.nt-blog-card--substack .nt-blog-card__sub {
 		color: rgba(26, 26, 26, 0.75);
 	}
+	.nt-blog-card--kaggle .nt-blog-card__stat strong {
+		color: #1a1a1a;
+	}
+	.nt-blog-card--kaggle .nt-blog-card__stat span {
+		color: rgba(26, 26, 26, 0.75);
+	}
 	.nt-blog-card--kaggle .nt-blog-card__cta,
 	.nt-blog-card--substack .nt-blog-card__cta {
 		border-bottom-color: rgba(26, 26, 26, 0.35);
@@ -620,6 +626,36 @@
 		color: #fff;
 		border-left-color: #e53935;
 	}
+	.nt-blog-card--shaders {
+		background-color: #0d0d0d;
+		background-image:
+			linear-gradient(90deg, rgba(8, 8, 12, 0.90) 0%, rgba(8, 8, 12, 0.72) 52%, rgba(8, 8, 12, 0.38) 100%),
+			url("images/shaders-screenshot.jpg");
+		background-size: cover;
+		background-position: center;
+		color: #fff;
+		border-left-color: #7c4dff;
+	}
+	.nt-blog-card--osrs {
+		background-color: #0c0a08;
+		background-image:
+			linear-gradient(90deg, rgba(12, 10, 8, 0.90) 0%, rgba(12, 10, 8, 0.74) 52%, rgba(12, 10, 8, 0.42) 100%),
+			url("images/osrs-screenshot.jpg");
+		background-size: cover;
+		background-position: center 28%;
+		color: #fff;
+		border-left-color: #c9a227;
+	}
+	.nt-blog-card--webdev {
+		background-color: #0d0d0d;
+		background-image:
+			linear-gradient(90deg, rgba(13, 13, 13, 0.88) 0%, rgba(13, 13, 13, 0.66) 52%, rgba(13, 13, 13, 0.28) 100%),
+			url("images/webdev-experiments-screenshot.jpg");
+		background-size: cover;
+		background-position: left top;
+		color: #fff;
+		border-left-color: #ffde44;
+	}
 	.nt-blog-card--stuff .nt-blog-card__platform,
 	.nt-blog-card--stuff .nt-blog-card__sub,
 	.nt-blog-card--stuff .nt-blog-card__cta,
@@ -628,7 +664,16 @@
 	.nt-blog-card--rocknroller .nt-blog-card__cta,
 	.nt-blog-card--itch .nt-blog-card__platform,
 	.nt-blog-card--itch .nt-blog-card__sub,
-	.nt-blog-card--itch .nt-blog-card__cta {
+	.nt-blog-card--itch .nt-blog-card__cta,
+	.nt-blog-card--shaders .nt-blog-card__platform,
+	.nt-blog-card--shaders .nt-blog-card__sub,
+	.nt-blog-card--shaders .nt-blog-card__cta,
+	.nt-blog-card--osrs .nt-blog-card__platform,
+	.nt-blog-card--osrs .nt-blog-card__sub,
+	.nt-blog-card--osrs .nt-blog-card__cta,
+	.nt-blog-card--webdev .nt-blog-card__platform,
+	.nt-blog-card--webdev .nt-blog-card__sub,
+	.nt-blog-card--webdev .nt-blog-card__cta {
 		text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8);
 	}
 	.nt-blog-card--mindtricks .nt-blog-card__platform,
@@ -637,6 +682,7 @@
 	.nt-blog-card--kaggle .nt-blog-card__platform,
 	.nt-blog-card--kaggle .nt-blog-card__sub,
 	.nt-blog-card--kaggle .nt-blog-card__cta,
+	.nt-blog-card--kaggle .nt-blog-card__stats,
 	.nt-blog-card--substack .nt-blog-card__platform,
 	.nt-blog-card--substack .nt-blog-card__sub,
 	.nt-blog-card--substack .nt-blog-card__cta {
@@ -704,6 +750,31 @@
 		color: #fff;
 		border-bottom: 2px solid rgba(255,255,255,0.5);
 		padding-bottom: 2px;
+	}
+	.nt-blog-card__stats {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 10px 20px;
+		margin-top: 16px;
+	}
+	.nt-blog-card__stat {
+		display: flex;
+		flex-direction: column;
+		min-width: 4.6em;
+	}
+	.nt-blog-card__stat strong {
+		font-size: 1.05em;
+		font-weight: 800;
+		letter-spacing: -0.02em;
+		line-height: 1.2;
+		color: inherit;
+	}
+	.nt-blog-card__stat span {
+		font-size: 0.68em;
+		font-weight: 700;
+		letter-spacing: 0.14em;
+		text-transform: uppercase;
+		opacity: 0.8;
 	}
 	.colorlib-experience.nt-tight {
 		padding-bottom: 3em;
@@ -814,9 +885,17 @@
 		flex: 1 1 auto;
 		margin-bottom: 0;
 	}
+	.nt-two-col-row .nt-blog-card__stats {
+		margin-top: auto;
+		padding-top: 16px;
+	}
 	.nt-two-col-row .nt-blog-card__cta {
 		margin-top: auto;
 		padding-top: 20px;
+	}
+	.nt-two-col-row .nt-blog-card--kaggle .nt-blog-card__cta {
+		margin-top: 0;
+		padding-top: 16px;
 	}
 	.nt-two-col-row .nt-pixel-embed {
 		display: block;
@@ -1276,10 +1355,38 @@
 			background-color: #0d0d0d !important;
 			color: #fff;
 		}
+		.nt-blog-card--shaders {
+			background-image: none !important;
+			background-color: #1a1230 !important;
+			color: #fff;
+		}
+		.nt-blog-card--osrs {
+			background-image: none !important;
+			background-color: #0c0a08 !important;
+			color: #fff;
+		}
+		.nt-blog-card--webdev {
+			background-image: none !important;
+			background-color: #0d0d0d !important;
+			color: #fff;
+		}
 		.nt-blog-card--kaggle .nt-blog-card__platform,
 		.nt-blog-card--kaggle .nt-blog-card__title,
 		.nt-blog-card--kaggle .nt-blog-card__sub,
 		.nt-blog-card--kaggle .nt-blog-card__cta,
+		.nt-blog-card--kaggle .nt-blog-card__stats {
+			text-shadow: none;
+			gap: 8px 12px;
+		}
+		.nt-blog-card--kaggle .nt-blog-card__stat {
+			min-width: 0;
+		}
+		.nt-blog-card--kaggle .nt-blog-card__platform,
+		.nt-blog-card--kaggle .nt-blog-card__title,
+		.nt-blog-card--kaggle .nt-blog-card__sub,
+		.nt-blog-card--kaggle .nt-blog-card__cta,
+		.nt-blog-card--kaggle .nt-blog-card__stat strong,
+		.nt-blog-card--kaggle .nt-blog-card__stat span,
 		.nt-blog-card--itch .nt-blog-card__platform,
 		.nt-blog-card--itch .nt-blog-card__title,
 		.nt-blog-card--itch .nt-blog-card__sub,
@@ -1295,7 +1402,19 @@
 		.nt-blog-card--rocknroller .nt-blog-card__platform,
 		.nt-blog-card--rocknroller .nt-blog-card__title,
 		.nt-blog-card--rocknroller .nt-blog-card__sub,
-		.nt-blog-card--rocknroller .nt-blog-card__cta {
+		.nt-blog-card--rocknroller .nt-blog-card__cta,
+		.nt-blog-card--shaders .nt-blog-card__platform,
+		.nt-blog-card--shaders .nt-blog-card__title,
+		.nt-blog-card--shaders .nt-blog-card__sub,
+		.nt-blog-card--shaders .nt-blog-card__cta,
+		.nt-blog-card--osrs .nt-blog-card__platform,
+		.nt-blog-card--osrs .nt-blog-card__title,
+		.nt-blog-card--osrs .nt-blog-card__sub,
+		.nt-blog-card--osrs .nt-blog-card__cta,
+		.nt-blog-card--webdev .nt-blog-card__platform,
+		.nt-blog-card--webdev .nt-blog-card__title,
+		.nt-blog-card--webdev .nt-blog-card__sub,
+		.nt-blog-card--webdev .nt-blog-card__cta {
 			color: #fff !important;
 		}
 		.nt-blog-card,
@@ -1418,6 +1537,7 @@
 						<li><a href="#" data-nav-section="experience"><svg class="nt-pix" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M2 8h2v12H2zm18 0h2v12h-2zM4 6h16v2H4zm0 14h16v2H4zM8 4h2v2H8zm2-2h4v2h-4zm4 2h2v2h-2z"/></svg>Experience</a></li>
 						<li><a href="#" data-nav-section="apps"><svg class="nt-pix" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M4 2h16v2H4zm0 14h16v2H4zM2 4h2v12H2zm18 0h2v12h-2zm-9 14h2v2h-2zm-3 2h8v2H8z"/></svg>Apps</a></li>
 						<li><a href="#" data-nav-section="games"><svg class="nt-pix" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M4 4h16v2H4zm0 14h16v2H4zM2 6h2v12H2zm18 0h2v12h-2zM8 9h2v6H8z"/><path d="M6 11h6v2H6zm8-2h2v2h-2zm2 4h2v2h-2z"/></svg>Games</a></li>
+						<li><a href="#" data-nav-section="fun"><svg class="nt-pix" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M11 2h2v4h-2zm0 16h2v4h-2zM2 11h4v2H2zm16 0h4v2h-4zM6 6h2v2H6zm10 0h2v2h-2zM6 16h2v2H6zm10 0h2v2h-2zM10 10h4v4h-4z"/></svg>For Fun</a></li>
 					</ul>
 				</div>
 			</nav>
@@ -1674,6 +1794,11 @@
 							<div class="nt-blog-card__platform">Kaggle</div>
 							<div class="nt-blog-card__title">Data Science &amp; ML Notebooks</div>
 							<div class="nt-blog-card__sub">Competition notebooks, deep learning experiments, and machine learning walkthroughs &mdash; EDA, feature engineering, mode selection, regression, categorical. Constrained optimization, Neural Networks, Traditional ML</div>
+							<div class="nt-blog-card__stats" aria-label="Public notebook totals">
+								<div class="nt-blog-card__stat"><strong>554,287</strong><span>views</span></div>
+								<div class="nt-blog-card__stat"><strong>3,994</strong><span>likes</span></div>
+								<div class="nt-blog-card__stat"><strong>8,170</strong><span>forks</span></div>
+							</div>
 							<div class="nt-blog-card__cta">Explore notebooks &rarr;</div>
 						</a>
 					</div>
@@ -1877,6 +2002,42 @@
 							<span class="nt-print-link__platform">Itch.io</span>
 							<span class="nt-print-link__title">Mindsweeper</span>
 							<span class="nt-print-link__url">nicapotato.itch.io/mindsweeper</span>
+						</a>
+					</div>
+				</div>
+			</div>
+		</section>
+
+			<section class="colorlib-featured nt-compact-featured" data-section="fun">
+			<div class="colorlib-narrow-content">
+				<div class="row">
+					<div class="col-md-12 animate-box" data-animate-effect="fadeInLeft">
+						<h2 class="colorlib-heading nt-pixel-heading animate-box">For Fun</h2>
+					</div>
+				</div>
+				<div class="row nt-two-col-row">
+					<div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
+						<a href="https://shaders.nicapotato.com/" target="_blank" rel="noopener noreferrer" class="nt-blog-card nt-blog-card--shaders" data-portfolio-item="shaders">
+							<div class="nt-blog-card__platform">shaders.nicapotato.com</div>
+							<div class="nt-blog-card__title">GLSL / WebGL demos</div>
+							<div class="nt-blog-card__sub">Static WebGL2 and WebGPU shader experiments &mdash; fractals, squid, corridor, and more.</div>
+							<div class="nt-blog-card__cta">Open demos &rarr;</div>
+						</a>
+					</div>
+					<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
+						<a href="https://osrs.nicapotato.com/" target="_blank" rel="noopener noreferrer" class="nt-blog-card nt-blog-card--osrs" data-portfolio-item="osrs">
+							<div class="nt-blog-card__platform">osrs.nicapotato.com</div>
+							<div class="nt-blog-card__title">Old School RuneScape tools</div>
+							<div class="nt-blog-card__sub">Money makers, quest and skill graphs, diaries, Sotetseg maze trainer, and The Fractured Archive.</div>
+							<div class="nt-blog-card__cta">Open tools &rarr;</div>
+						</a>
+					</div>
+					<div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
+						<a href="https://webdev-experiments.nicapotato.com/" target="_blank" rel="noopener noreferrer" class="nt-blog-card nt-blog-card--webdev" data-portfolio-item="webdev-experiments">
+							<div class="nt-blog-card__platform">webdev-experiments.nicapotato.com</div>
+							<div class="nt-blog-card__title">Web Dev Experiments</div>
+							<div class="nt-blog-card__sub">Client-only HTML, JS, and React experiments &mdash; single-player games, multiplayer rooms, and tutorial demos.</div>
+							<div class="nt-blog-card__cta">Open experiments &rarr;</div>
 						</a>
 					</div>
 				</div>
